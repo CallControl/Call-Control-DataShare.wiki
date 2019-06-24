@@ -271,3 +271,6 @@ Call Control will throw exception in case of error or access violations. The cal
 
 ***
 <a name="android_restrictions"><sup>1</sup></a> The problem with permission model is that Android requires that application providing permission is installed prior to the application requiring the provided permission. In the opposite case the requiring app never gets the permission granted.
+
+---
+_Call Control® is a registered trademark of Call Control, LLC_
