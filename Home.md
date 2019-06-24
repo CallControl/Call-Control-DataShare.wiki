@@ -102,14 +102,14 @@ The method is called using [ContentResolver.query](https://developer.android.com
 
 Call Control provides an easy-to-use library containing contract classes for easy integration. The library is provided as `aar` archive upon request.
 
-For more details on contract classes, please refer to included [javadoc](javadoc/index.html)
+For more details on contract classes, please refer to included [javadoc](https://callcontrol.github.io/Call-Control-DataShare/)
 
 ## Intents
 
 In addition to the [Content Provider based implementation](#how_its_done), Call Control provides an easier way to utilize its possibilities. There are [Intent](https://developer.android.com/reference/android/content/Intent) actions available to present certain Call Control UI screens eliminating the need to implement your own, plus providing some extra functionality otherwise unavailable, like numbers lookup.
 
 The actions provided are explained below in corresponding sections.   
-The action descriptions can be found in [javadoc](javadoc/com/callcontrol/datashare/CallControl.html).
+The action descriptions can be found in [javadoc](https://callcontrol.github.io/Call-Control-DataShare/com/callcontrol/datashare/CallControl.html).
 
 **Please Note**: In order to protect Call Control, your application, and the user experience we build together, Call Control requires the intents to be "signed". This process is automated by the library so not described here. This process ensures that each application sending an intent to Call Control is actually the application it pretends to be. 
 
@@ -122,7 +122,7 @@ Library methods:
 `CallControl.openBlockedList(Context)`   
 `CallControl.openBlockedList(Context, String)`
 
-Please find more details in [javadoc](javadoc/com/callcontrol/datashare/CallControl.html#openBlockedList-android.content.Context-).   
+Please find more details in [javadoc](https://callcontrol.github.io/com/callcontrol/datashare/CallControl.html#openBlockedList-android.content.Context-).   
 Please also check usage [examples](#examples_blocked).
 
 
@@ -138,7 +138,7 @@ Library methods:
 `CallControl.reportNumber(Context, Report)`   
 `CallControl.reportNumbers(Context, ArrayList<Report>)`
 
-Please find more details in [javadoc](javadoc/com/callcontrol/datashare/CallControl.html#report-android.content.Context-com.callcontrol.datashare.CallControl.Report-).   
+Please find more details in [javadoc](https://callcontrol.github.io/com/callcontrol/datashare/CallControl.html#report-android.content.Context-com.callcontrol.datashare.CallControl.Report-).   
 Please also check usage [examples](#examples_report).
 
 **Please Note**: When reporting a list of numbers, the `ifUnwanted` flag must be set identical for all the numbers in the list. In other words, you can report a list of unwanted calls, or a list of wanted calls, but not a mixed list containing both.
@@ -155,7 +155,7 @@ The number is preferred in "as is" formatting.
 Library method:   
 `CallControl.lookupNumber(Context, String)`   
 
-Please find more details in [javadoc](javadoc/com/callcontrol/datashare/CallControl.html#lookupNumber-android.content.Context-java.lang.String-).    
+Please find more details in [javadoc](https://callcontrol.github.io/com/callcontrol/datashare/CallControl.html#lookupNumber-android.content.Context-java.lang.String-).    
 Please also check usage [examples](#examples_lookup).
 
 
@@ -166,7 +166,7 @@ This action opens a screen which provides user control over which 3rd party apps
 Library method:   
 `CallControl.openAccessSettings(Context)`   
 
-Please find more details in [javadoc](javadoc/com/callcontrol/datashare/CallControl.html#openAccessSettings-android.content.Context-).    
+Please find more details in [javadoc](https://callcontrol.github.io/com/callcontrol/datashare/CallControl.html#openAccessSettings-android.content.Context-).    
 Please also check usage [examples](#examples_3rdparty).
 
 
