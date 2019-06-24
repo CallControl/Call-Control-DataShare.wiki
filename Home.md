@@ -122,7 +122,7 @@ Library methods:
 `CallControl.openBlockedList(Context)`   
 `CallControl.openBlockedList(Context, String)`
 
-Please find more details in [javadoc](https://callcontrol.github.io/com/callcontrol/datashare/CallControl.html#openBlockedList-android.content.Context-).   
+Please find more details in [javadoc](https://callcontrol.github.io/Call-Control-DataShare/com/callcontrol/datashare/CallControl.html#openBlockedList-android.content.Context-).   
 Please also check usage [examples](#examples_blocked).
 
 
@@ -138,7 +138,7 @@ Library methods:
 `CallControl.reportNumber(Context, Report)`   
 `CallControl.reportNumbers(Context, ArrayList<Report>)`
 
-Please find more details in [javadoc](https://callcontrol.github.io/com/callcontrol/datashare/CallControl.html#report-android.content.Context-com.callcontrol.datashare.CallControl.Report-).   
+Please find more details in [javadoc](https://callcontrol.github.io/Call-Control-DataShare/com/callcontrol/datashare/CallControl.html#report-android.content.Context-com.callcontrol.datashare.CallControl.Report-).   
 Please also check usage [examples](#examples_report).
 
 **Please Note**: When reporting a list of numbers, the `ifUnwanted` flag must be set identical for all the numbers in the list. In other words, you can report a list of unwanted calls, or a list of wanted calls, but not a mixed list containing both.
@@ -155,7 +155,7 @@ The number is preferred in "as is" formatting.
 Library method:   
 `CallControl.lookupNumber(Context, String)`   
 
-Please find more details in [javadoc](https://callcontrol.github.io/com/callcontrol/datashare/CallControl.html#lookupNumber-android.content.Context-java.lang.String-).    
+Please find more details in [javadoc](https://callcontrol.github.io/Call-Control-DataShare/com/callcontrol/datashare/CallControl.html#lookupNumber-android.content.Context-java.lang.String-).    
 Please also check usage [examples](#examples_lookup).
 
 
@@ -166,7 +166,7 @@ This action opens a screen which provides user control over which 3rd party apps
 Library method:   
 `CallControl.openAccessSettings(Context)`   
 
-Please find more details in [javadoc](https://callcontrol.github.io/com/callcontrol/datashare/CallControl.html#openAccessSettings-android.content.Context-).    
+Please find more details in [javadoc](https://callcontrol.github.io/Call-Control-DataShare/com/callcontrol/datashare/CallControl.html#openAccessSettings-android.content.Context-).    
 Please also check usage [examples](#examples_3rdparty).
 
 
