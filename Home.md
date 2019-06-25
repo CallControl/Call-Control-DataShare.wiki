@@ -100,7 +100,20 @@ The method is called using [ContentResolver.query](https://developer.android.com
 
 ## Contract Classes
 
-Call Control provides an easy-to-use library containing contract classes for easy integration. The library is provided as `aar` archive upon request.
+Call Control provides an easy-to-use library containing contract classes for easy integration. 
+
+To integrate with Call Control DataShare you need to install Call Control from [Google Play](https://play.google.com/store/apps/details?id=com.flexaspect.android.everycallcontrol), then in your application's `build.gradle` add the following dependency:
+
+```gradle
+dependencies {
+	...
+	implementation 'com.callcontrol:datashare:1.0.0'
+	...
+}
+
+```
+
+That's all you need to do to integrate, you can now use all power of Call Control!
 
 For more details on contract classes, please refer to included [javadoc](https://callcontrol.github.io/Call-Control-DataShare/)
 
