@@ -107,7 +107,7 @@ To integrate with Call Control DataShare you need to install Call Control from [
 ```gradle
 dependencies {
 	...
-	implementation 'com.callcontrol:datashare:1.0.0'
+	implementation 'com.callcontrol:datashare:1.1.0'
 	...
 }
 
@@ -133,7 +133,9 @@ In case you need to present the specific blocked record, you can pass an optiona
 
 Library methods:   
 `CallControl.openBlockedList(Context)`   
-`CallControl.openBlockedList(Context, String)`
+`CallControl.openBlockedList(Context, int)`   
+`CallControl.openBlockedList(Context, String)`   
+`CallControl.openBlockedList(Context, String, int)`
 
 Please find more details in [javadoc](https://callcontrol.github.io/Call-Control-DataShare/com/callcontrol/datashare/CallControl.html#openBlockedList-android.content.Context-).   
 Please also check usage [examples](#examples_blocked).
@@ -149,7 +151,9 @@ The bulk reporting is useful when user enables the integration and your applicat
 
 Library methods:   
 `CallControl.reportNumber(Context, Report)`   
-`CallControl.reportNumbers(Context, ArrayList<Report>)`
+`CallControl.reportNumber(Context, Report, int)`   
+`CallControl.reportNumbers(Context, ArrayList<Report>)`   
+`CallControl.reportNumbers(Context, ArrayList<Report>, int)`
 
 Please find more details in [javadoc](https://callcontrol.github.io/Call-Control-DataShare/com/callcontrol/datashare/CallControl.html#report-android.content.Context-com.callcontrol.datashare.CallControl.Report-).   
 Please also check usage [examples](#examples_report).
@@ -165,8 +169,9 @@ Please suggest user to lookup the information about any number via this action w
 
 The number is preferred in "as is" formatting.
 
-Library method:   
+Library methods:   
 `CallControl.lookupNumber(Context, String)`   
+`CallControl.lookupNumber(Context, String, int)`   
 
 Please find more details in [javadoc](https://callcontrol.github.io/Call-Control-DataShare/com/callcontrol/datashare/CallControl.html#lookupNumber-android.content.Context-java.lang.String-).    
 Please also check usage [examples](#examples_lookup).
@@ -176,8 +181,9 @@ Please also check usage [examples](#examples_lookup).
 
 This action opens a screen which provides user control over which 3rd party apps have access to Call Control. User can allow or block access for any 3rd party apps ever accessed Call Control.
 
-Library method:   
+Library methods:   
 `CallControl.openAccessSettings(Context)`   
+`CallControl.openAccessSettings(Context, int)`   
 
 Please find more details in [javadoc](https://callcontrol.github.io/Call-Control-DataShare/com/callcontrol/datashare/CallControl.html#openAccessSettings-android.content.Context-).    
 Please also check usage [examples](#examples_3rdparty).
@@ -272,6 +278,21 @@ To open 3rd Party Access screen:
 
 ```java
 CallControl.openAccessSettings(context);
+```
+
+### Intent Flags
+
+In all Intent-based actions you can specify intent flags, which will be set to the intent. To do that, you can use  the appropriate method overload, like this:   
+
+```java
+CallControl.openAccessSettings(context, Intent.FLAG_ACTIVITY_NEW_TASK);
+```
+
+or like this:
+
+```java
+String phoneNumber = "5554443333";
+CallControl.lookup(context, phoneNumber, Intent.FLAG_ACTIVITY_NEW_TASK);
 ```
 
 
